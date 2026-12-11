@@ -26,15 +26,27 @@
       }
     },
     {
-      "id": "grok-sail",
+      "id": "grok-builders",
       "from": "2026-12-11",
       "title": {
-        "ko": "Grok/Sail 해커톤 참가 — 결과 발표 대기",
-        "en": "Joined the Grok/Sail hackathon — awaiting results"
+        "ko": "Grok for Builders 신청 — 결과 대기 중",
+        "en": "Applied to Grok for Builders — awaiting decision"
       },
       "body": {
-        "ko": "Grok/Sail 해커톤에 참가했어요. 결과 발표를 기다리고 있어요.",
-        "en": "We entered the Grok/Sail hackathon. We're now waiting for the results to be announced."
+        "ko": "Grok for Builders 프로그램에 신청했어요. 결과 발표를 기다리고 있어요.",
+        "en": "We applied to the Grok for Builders program. We're now waiting for the decision."
+      }
+    },
+    {
+      "id": "sail-startups",
+      "from": "2026-12-11",
+      "title": {
+        "ko": "Sail for Startups 신청 — 결과 대기 중",
+        "en": "Applied to Sail for Startups — awaiting decision"
+      },
+      "body": {
+        "ko": "Sail for Startups 크레딧 프로그램에 신청했어요. 결과 발표를 기다리고 있어요.",
+        "en": "We applied to the Sail for Startups credit program. We're now waiting for the decision."
       }
     },
     {
@@ -71,6 +83,18 @@
       "body": {
         "ko": "붐힐마을 인형뽑기가 12월 8일 iPhone에 출시됐어요. 다오, 배찌 등 공식 캐릭터 7종과 붐힐마을 10개 스테이지를 3D 물리 인형뽑기로 즐길 수 있어요. App Store에서 지금 바로 받을 수 있고, Android는 준비 중이에요.",
         "en": "Boomhill Village claw game launched on iPhone on December 8. Play 10 Boomhill stages with 7 official 3D characters including Dao and Bazzi in a real-physics claw machine. Available now on the App Store; Android is coming soon."
+      }
+    },
+    {
+      "id": "v1010",
+      "from": "2026-12-08",
+      "title": {
+        "ko": "본편 v1.0.10 업데이트 — 멕시코·인도네시아·필리핀 추가",
+        "en": "v1.0.10 update is live — Mexico, Indonesia and the Philippines"
+      },
+      "body": {
+        "ko": "본편 업데이트가 App Store에는 1.0.10으로, Google Play에는 12월 7일에 배포됐어요. 세계 지도가 국기로 바뀌고, 멕시코·인도네시아·필리핀 3개 나라와 새 인형이 추가됐어요.",
+        "en": "The main game update is out as 1.0.10 on the App Store and went live on Google Play on December 7, adding Mexico, Indonesia and the Philippines with new dolls."
       }
     },
     {
@@ -122,18 +146,6 @@
       }
     },
     {
-      "id": "launch",
-      "from": "2026-11-13",
-      "title": {
-        "ko": "양대 마켓 146개국 정식 출시 완료",
-        "en": "Launched in 146 countries"
-      },
-      "body": {
-        "ko": "App Store와 Google Play에 같은 날 정식 출시했어요. 로그인 없이 설치하면 바로 플레이할 수 있고, 146개국에 함께 열렸어요. 출시 때는 다섯 나라에서 시작했고, 지금은 호주·뉴질랜드·캐나다·멕시코·인도네시아·필리핀을 더해 11개국 190스테이지, 66종 인형으로 이어져요.",
-        "en": "We launched on the App Store and Google Play on the same day. Install and play free without signing in, in 146 countries. We started with five countries and the world map now runs through eleven — Australia, New Zealand, Canada, Mexico, Indonesia and the Philippines included — for 190 stages and 66 doll types in all."
-      }
-    },
-    {
       "id": "trophy",
       "from": "2026-11-14",
       "title": {
@@ -143,6 +155,18 @@
       "body": {
         "ko": "구매와 후원 금액을 합친 금액이 1,000원, 5,000원, 10,000원, 100,000원에 닿을 때마다 동·은·금·다이아 트로피가 하나씩 생겨요. 세계 지도에서 트로피 진열장을 열면 지금까지 모은 트로피를 볼 수 있어요.",
         "en": "Each time your purchases and support reach 1,000, 5,000, 10,000 or 100,000 won, a bronze, silver, gold or diamond trophy is added. Open the trophy hall from the world map to see the trophies you have collected."
+      }
+    },
+    {
+      "id": "launch",
+      "from": "2026-11-13",
+      "title": {
+        "ko": "양대 마켓 146개국 정식 출시 완료",
+        "en": "Launched in 146 countries"
+      },
+      "body": {
+        "ko": "App Store와 Google Play에 같은 날 정식 출시했어요. 로그인 없이 설치하면 바로 플레이할 수 있고, 146개국에 함께 열렸어요. 출시 때는 다섯 나라에서 시작했고, 지금은 호주·뉴질랜드·캐나다·멕시코·인도네시아·필리핀을 더해 11개국 190스테이지, 66종 인형으로 이어져요.",
+        "en": "We launched on the App Store and Google Play on the same day. Install and play free without signing in, in 146 countries. We started with five countries and the world map now runs through eleven — Australia, New Zealand, Canada, Mexico, Indonesia and the Philippines included — for 190 stages and 66 doll types in all."
       }
     }
   ]
