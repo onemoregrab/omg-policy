@@ -1,8 +1,22 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>한 판 더! 인형뽑기</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="https://onemoregrab.com/pv-site/assets/portal.css?v=20261211b">
-<style>body{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#F4F5F7;color:#2B1E4A;margin:0;padding:40px 20px;text-align:center}a{color:var(--accent-main, #1D4ED8);display:block;margin:12px 0;font-size:1.1rem}</style></head>
+<link rel="stylesheet" href="https://onemoregrab.com/pv-site/assets/portal.css?v=20261211d">
+<style>:root { --accent-main:#FF8FB8; --accent-hi:#FFC53D; --gold:#FFC53D; --pink:#FF8FB8; --mint:#6FE0C5; --violet:#8B5CF6; --bar-bg:rgba(30,20,58,.55); --navy-bg:#17102B; --navy-card:rgba(255,247,236,.055); --cream-bg:#17102B; --cream-card:rgba(255,247,236,.055); --cream-line:rgba(255,247,236,.13); --ink-dark:#FFF7EC; --ink-muted:#B9B0D6; --text-light:#FFF7EC; --muted-light:#7E74A3; }body{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;background-color:#17102B; background-image:radial-gradient(560px 420px at 12% 6%, rgba(91,46,229,.38), transparent 70%), radial-gradient(520px 400px at 88% 10%, rgba(255,92,138,.30), transparent 70%), radial-gradient(560px 440px at 85% 92%, rgba(31,169,138,.28), transparent 70%), radial-gradient(520px 420px at 8% 90%, rgba(139,92,246,.34), transparent 70%);color:#FFF7EC;margin:0;padding:40px 20px;text-align:center}a{color:#FF8FB8;display:block;margin:12px 0;font-size:1.1rem}main h1{background:linear-gradient(92deg, #FF8FB8 10%, #FFC53D 90%); -webkit-background-clip:text; background-clip:text; color:transparent;}
+/* B안(딥 아케이드 프리미엄) — portal.css 공용 컴포넌트 오버라이드 (색상만) */
+header.riot-bar { background:rgba(30,20,58,.55); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border-bottom-color:rgba(255,247,236,.13); }
+header.riot-bar .nav-dropdown { background:rgba(30,20,58,.66); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border-color:rgba(255,247,236,.13); }
+header.riot-bar .nav-dropdown a:hover { background:#FF8FB8; color:#33160A; }
+header.riot-bar .mob-drawer { background:rgba(30,20,58,.66); }
+footer.foot { background:rgba(10,6,22,.45); color:#7E74A3; }
+footer.foot .foot-brand { color:#FFF7EC; }
+footer.foot .foot-sns, footer.foot .foot-links { color:#B9B0D6; }
+footer.foot .foot-sns a:hover, footer.foot .foot-links a:hover { color:#FFF7EC; }
+footer.foot .foot-biz { color:#7E74A3; }
+footer.foot .foot-biz-details > summary { color:#B9B0D6; }
+footer.foot .foot-copy { color:#7E74A3; }
+.btn-ghost, .tft-btn-ghost { background:rgba(255,247,236,.055); border-color:rgba(255,247,236,.13); color:#FFF7EC; }
+</style></head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="riot-bar">
