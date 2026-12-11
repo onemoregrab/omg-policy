@@ -1,4 +1,17 @@
 {
   "version": 1,
-  "notices": []
+  "notices": [
+    {
+      "id": "boomhill-launch",
+      "from": "2026-12-08",
+      "title": {
+        "ko": "붐힐마을 인형뽑기 iPhone 출시",
+        "en": "Boomhill Village claw game is live on iPhone"
+      },
+      "body": {
+        "ko": "붐힐마을 인형뽑기가 12월 8일 iPhone에 출시됐어요. 다오, 배찌 등 공식 캐릭터 7종과 붐힐마을 10개 스테이지를 3D 물리 인형뽑기로 즐길 수 있어요. App Store에서 지금 바로 받을 수 있고, Android는 준비 중이에요.",
+        "en": "Boomhill Village claw game launched on iPhone on December 8. Play 10 Boomhill stages with 7 official 3D characters including Dao and Bazzi in a real-physics claw machine. Available now on the App Store; Android is coming soon."
+      }
+    }
+  ]
 }
