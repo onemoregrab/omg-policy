@@ -2,6 +2,30 @@
   "version": 1,
   "notices": [
     {
+      "id": "jan5-event",
+      "from": "2026-12-11",
+      "title": {
+        "ko": "1월 5일까지 접속하면 한정 아이템 증정!",
+        "en": "Log in by Jan 5 · Limited Holiday Items"
+      },
+      "body": {
+        "ko": "1월 5일까지 게임에 접속하면 크리스마스 시즌 한정 아이템을 받을 수 있어요. 매일 접속해서 한정 아이템을 놓치지 마세요.",
+        "en": "Log in by January 5 to receive limited holiday items. Check in every day during the Christmas season so you don't miss them."
+      }
+    },
+    {
+      "id": "boomhill-launch",
+      "from": "2026-12-08",
+      "title": {
+        "ko": "붐힐마을 인형뽑기 iPhone 출시",
+        "en": "Boomhill Village claw game is live on iPhone"
+      },
+      "body": {
+        "ko": "붐힐마을 인형뽑기가 12월 8일 iPhone에 출시됐어요. 다오, 배찌 등 공식 캐릭터 7종과 붐힐마을 10개 스테이지를 3D 물리 인형뽑기로 즐길 수 있어요. App Store에서 지금 바로 받을 수 있고, Android는 준비 중이에요.",
+        "en": "Boomhill Village claw game launched on iPhone on December 8. Play 10 Boomhill stages with 7 official 3D characters including Dao and Bazzi in a real-physics claw machine. Available now on the App Store; Android is coming soon."
+      }
+    },
+    {
       "id": "v105",
       "from": "2026-11-18",
       "title": {
