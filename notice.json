@@ -2,6 +2,18 @@
   "version": 1,
   "notices": [
     {
+      "id": "privacy-ranking",
+      "from": "2026-12-26",
+      "title": {
+        "ko": "약관·개인정보처리방침 개정 안내 (시행 2027년 1월 25일)",
+        "en": "Terms & Privacy update (Jan 25, 2027)"
+      },
+      "body": {
+        "ko": "랭킹 기능을 넣기 위해 문서를 고쳐요. 만 14세 이상이 직접 [참가하기]를 눌렀을 때만 별명, 캐릭터 모습, 스테이지 기록이 랭킹 서버에 저장되고 다른 사람에게 보여요. 참가하지 않으면 지금과 같고, 코인과 환불 조건은 바뀌지 않아요.\n2027년 1월 25일부터 시행하며, 그때까지 거부 의사를 밝히지 않고 계속 이용하면 바뀐 약관에 동의한 것으로 봐요. 자세한 내용은 설정의 공지에서 볼 수 있어요.",
+        "en": "We are adding an optional ranking. Only if you are 14 or over and tap Join, your nickname, character and stage results are stored and shown to others. Coins and refunds do not change. Effective Jan 25, 2027. If you keep playing until then without objecting, you agree to the new Terms."
+      }
+    },
+    {
       "id": "jan5-event",
       "from": "2026-12-11",
       "title": {
